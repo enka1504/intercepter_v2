@@ -1,0 +1,22 @@
+{
+  "manifest_version": "submission_manifest.v1",
+  "repo_layout_rules": {
+    "manifest_path": "submission_manifest.json",
+    "readme_path": "README.md",
+    "artifacts_dir": "artifacts",
+    "artifact_extension": ".zip"
+  },
+  "artifacts": [
+    {
+      "family_id": "cf_interceptor",
+      "interface_version": "submission_zip.v1",
+      "artifact_path": "artifacts/cf_interceptor/submission.zip",
+      "sha256": "9d670aba901aa81ae82f5bb4c2701295cf2220acd01e2f2cc31dc6d50b433bfe",
+      "size_bytes": 13510166,
+      "metadata": {
+        "packaged_with": "swarm_cli",
+        "source_dir_name": "m789-update-v1"
+      }
+    }
+  ]
+}
